@@ -31,13 +31,6 @@
             #binding-cells = <0>;
             bindings = <&tog 1>, <&to 1>;
         };
-
-        new_behavior: new_behavior {
-            compatible = "zmk,behavior-tap-dance";
-            label = "NEW_BEHAVIOR";
-            #binding-cells = <0>;
-            bindings = <&tog 1>, <&to 1>;
-        };
     };
 
     keymap {
@@ -57,8 +50,8 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans     &trans     &trans     &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans     &mkp MB4   &mkp MB5   &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mkp LCLK  &mkp RCLK  &mo 4   &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mo 0      &mo 4      &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mkp LCLK  &mkp RCLK  &mo 5   &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mo 4      &mo 5      &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MCLK  &none      &none      &trans  &trans  &trans
             >;
         };
