@@ -38,11 +38,11 @@
 
         layer_0 {
             bindings = <
-&none       &none  &none         &none     &none    &none                                       &none      &none  &none      &none      &none      &none
-&kp ESCAPE  &kp Q  &kp W         &kp E     &kp R    &kp T                                       &kp Y      &kp U  &kp I      &kp O      &kp P      &kp EQUAL
-&mo 2       &kp A  &kp S         &kp D     &kp F    &kp G      &none      &none                 &kp H      &kp J  &kp K      &kp L      &kp SEMI   &kp SQT
-&kp LSHFT   &kp Z  &kp X         &kp C     &kp V    &kp B      &kp SPACE  &kp RET               &kp N      &kp M  &kp MINUS  &sh_bksp   &kp SLASH  &kp BACKSLASH
-&kp LCTRL   &mo 3  &kp LEFT_ALT  &kp LCMD  &kp TAB  &kp SPACE  &kp GRAVE  &tap_dance_key_mouse  &kp ENTER  &none  &none      &kp TILDE  &kp COMMA  &kp PERIOD
+&none       &none  &none         &none     &none    &none                                       &none      &none  &none      &none          &none      &none
+&kp ESCAPE  &kp Q  &kp W         &kp E     &kp R    &kp T                                       &kp Y      &kp U  &kp I      &kp O          &kp P      &kp EQUAL
+&mo 2       &kp A  &kp S         &kp D     &kp F    &kp G      &none      &none                 &kp H      &kp J  &kp K      &kp L          &sh_bksp   &kp SQT
+&kp LSHFT   &kp Z  &kp X         &kp C     &kp V    &kp B      &kp SPACE  &kp RET               &kp N      &kp M  &kp MINUS  &kp SEMICOLON  &kp SLASH  &kp BACKSLASH
+&kp LCTRL   &mo 3  &kp LEFT_ALT  &kp LCMD  &kp TAB  &kp SPACE  &kp GRAVE  &tap_dance_key_mouse  &kp ENTER  &none  &none      &kp TILDE      &kp COMMA  &kp PERIOD
             >;
         };
 
